@@ -41,7 +41,7 @@ function initCurrentYear() {
 // --------------------------------------------------------------------
 function initTheme() {
   const toggleBtns = document.querySelectorAll('.theme-toggle');
-  const saved = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  const saved = localStorage.getItem('theme') || 'light';
   document.documentElement.setAttribute('data-theme', saved);
 
   toggleBtns.forEach(btn => {
